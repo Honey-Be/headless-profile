@@ -1,0 +1,17 @@
+{
+  "name": "headless-profile",
+  "version": "0.1.0",
+  "description": "",
+  "author": "NEWSNIPER",
+  "license": "LGPL-2.1-or-later",
+  "packageManager": "pnpm@10.24.0",
+  "dependencies": {
+    "@portabletext/types": "^3.0.0",
+    "js-yaml": "^4.1.1"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^24.10.1",
+		"typescript": "^5"
+  }
+}
